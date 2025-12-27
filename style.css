@@ -1,0 +1,92 @@
+body {
+    background: #fdf2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: #fff9f0;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    border: 2px solid #e0c097;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    text-align: center;
+}
+
+.title {
+    font-family: 'Dancing Script', cursive;
+    color: #d63384;
+    font-size: 2.5rem;
+}
+
+.letter-body {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    line-height: 1.8;
+    color: #444;
+    font-size: 1.1rem;
+    margin: 20px 0;
+    text-align: right; /* اردو کے لیے */
+    direction: rtl;
+}
+
+.actions {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: 50px;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yesBtn {
+    background: #ff4d6d;
+    color: white;
+    font-weight: bold;
+}
+
+#noBtn {
+    background: #888;
+    color: white;
+    position: absolute; /* حرکت کرنے کے لیے ضروری */
+}
+
+.hidden { display: none; }
+
+#success-screen {
+    text-align: center;
+    animation: fadeIn 1s ease-in;
+}
+
+.message-box h1 { color: #ff4d6d; font-size: 3rem; }
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.heart-animation {
+    font-size: 100px;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
